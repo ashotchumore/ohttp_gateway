@@ -1,0 +1,5 @@
+*.pem
+app-gateway-go
+gateway
+.DS_Store
+cert/

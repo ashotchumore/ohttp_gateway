@@ -1,0 +1,7 @@
+# [START runtime]
+service: default
+runtime: go116
+env_variables:
+  SEED_SECRET_KEY: "99fe7e7aa97178f40c8cc145d38b3d25"
+  TARGET_REWRITES: "{ "example.org": { "Scheme": "http", "Host": "localhost:8080" } }" 
+# [END runtime]
